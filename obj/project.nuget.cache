@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "dgSpecHash": "gtcxBxbwuGE=",
+  "success": true,
+  "projectFilePath": "Z:\\projetos de C#\\Gestao de aluno ZJ\\Gestao de aluno ZJ\\Gestao de aluno ZJ.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ZEBEDEU JORGE\\.nuget\\packages\\microsoft.bcl.cryptography\\10.0.15\\microsoft.bcl.cryptography.10.0.15.nupkg.sha512",
+    "C:\\Users\\ZEBEDEU JORGE\\.nuget\\packages\\microsoft.data.sqlclient\\8.0.0\\microsoft.data.sqlclient.8.0.0.nupkg.sha512",
+    "C:\\Users\\ZEBEDEU JORGE\\.nuget\\packages\\microsoft.data.sqlclient.extensions.abstractions\\8.0.0\\microsoft.data.sqlclient.extensions.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\ZEBEDEU JORGE\\.nuget\\packages\\microsoft.data.sqlclient.internal.logging\\8.0.0\\microsoft.data.sqlclient.internal.logging.8.0.0.nupkg.sha512",
+    "C:\\Users\\ZEBEDEU JORGE\\.nuget\\packages\\microsoft.data.sqlclient.sni.runtime\\8.0.0\\microsoft.data.sqlclient.sni.runtime.8.0.0.nupkg.sha512",
+    "C:\\Users\\ZEBEDEU JORGE\\.nuget\\packages\\microsoft.extensions.caching.abstractions\\10.0.15\\microsoft.extensions.caching.abstractions.10.0.15.nupkg.sha512",
+    "C:\\Users\\ZEBEDEU JORGE\\.nuget\\packages\\microsoft.extensions.caching.memory\\10.0.15\\microsoft.extensions.caching.memory.10.0.15.nupkg.sha512",
+    "C:\\Users\\ZEBEDEU JORGE\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.15\\microsoft.extensions.dependencyinjection.abstractions.10.0.15.nupkg.sha512",
+    "C:\\Users\\ZEBEDEU JORGE\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.15\\microsoft.extensions.logging.abstractions.10.0.15.nupkg.sha512",
+    "C:\\Users\\ZEBEDEU JORGE\\.nuget\\packages\\microsoft.extensions.options\\10.0.15\\microsoft.extensions.options.10.0.15.nupkg.sha512",
+    "C:\\Users\\ZEBEDEU JORGE\\.nuget\\packages\\microsoft.extensions.primitives\\10.0.15\\microsoft.extensions.primitives.10.0.15.nupkg.sha512",
+    "C:\\Users\\ZEBEDEU JORGE\\.nuget\\packages\\microsoft.sqlserver.server\\1.0.0\\microsoft.sqlserver.server.1.0.0.nupkg.sha512",
+    "C:\\Users\\ZEBEDEU JORGE\\.nuget\\packages\\system.threading.ratelimiting\\10.0.15\\system.threading.ratelimiting.10.0.15.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Ocorreu um erro ao obter os dados de vulnerabilidade do pacote: Não é possível carregar o índice de serviço para a origem https://api.nuget.org/v3/index.json.",
+      "projectPath": "Z:\\projetos de C#\\Gestao de aluno ZJ\\Gestao de aluno ZJ\\Gestao de aluno ZJ.csproj",
+      "warningLevel": 1,
+      "filePath": "Z:\\projetos de C#\\Gestao de aluno ZJ\\Gestao de aluno ZJ\\Gestao de aluno ZJ.csproj",
+      "targetGraphs": []
+    }
+  ]
+}

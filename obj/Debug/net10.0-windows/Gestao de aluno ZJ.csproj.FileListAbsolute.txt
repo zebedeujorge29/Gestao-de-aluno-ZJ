@@ -1,0 +1,62 @@
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\Gestao de aluno ZJ.exe
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\Gestao de aluno ZJ.deps.json
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\Gestao de aluno ZJ.runtimeconfig.json
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\Gestao de aluno ZJ.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\Gestao de aluno ZJ.pdb
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\Microsoft.Bcl.Cryptography.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Internal.Logging.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Memory.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\Microsoft.Extensions.Options.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\Microsoft.SqlServer.Server.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\System.Threading.RateLimiting.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\cs\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\de\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\es\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\fr\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\it\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\ja\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\ko\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\pl\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\pt-BR\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\ru\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\tr\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\zh-Hans\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\zh-Hant\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\bin\Debug\net10.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\obj\Debug\net10.0-windows\Gestao de aluno ZJ.csproj.AssemblyReference.cache
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\obj\Debug\net10.0-windows\Gestao_de_aluno_ZJ.Form1.resources
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\obj\Debug\net10.0-windows\Gestao_de_aluno_ZJ.FormGeAlunos.resources
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\obj\Debug\net10.0-windows\Gestao_de_aluno_ZJ.FrmCadastrarAluno.resources
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\obj\Debug\net10.0-windows\Gestao_de_aluno_ZJ.Properties.Resources.resources
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\obj\Debug\net10.0-windows\Gestao de aluno ZJ.csproj.GenerateResource.cache
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\obj\Debug\net10.0-windows\Gestao de aluno ZJ.GeneratedMSBuildEditorConfig.editorconfig
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\obj\Debug\net10.0-windows\Gestao de aluno ZJ.AssemblyInfoInputs.cache
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\obj\Debug\net10.0-windows\Gestao de aluno ZJ.AssemblyInfo.cs
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\obj\Debug\net10.0-windows\Gestao de aluno ZJ.csproj.CoreCompileInputs.cache
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\obj\Debug\net10.0-windows\Gestao d.49F47B7A.Up2Date
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\obj\Debug\net10.0-windows\Gestao de aluno ZJ.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\obj\Debug\net10.0-windows\refint\Gestao de aluno ZJ.dll
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\obj\Debug\net10.0-windows\Gestao de aluno ZJ.pdb
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\obj\Debug\net10.0-windows\Gestao de aluno ZJ.genruntimeconfig.cache
+Z:\projetos de C#\Gestao de aluno ZJ\Gestao de aluno ZJ\obj\Debug\net10.0-windows\ref\Gestao de aluno ZJ.dll
